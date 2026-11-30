@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:62e77a6)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:5a3db73)
 
 if exists("b:current_syntax")
    finish
@@ -3043,6 +3043,7 @@ syn keyword cp2kKeyword AUTO_ENU_TOL
 syn keyword cp2kKeyword AUTO_RMAX_SCALE
 syn keyword cp2kKeyword AUTO_RMIN_SCALE
 syn keyword cp2kKeyword AUTO_RMT
+syn keyword cp2kKeyword AUTO_TIMESTEP
 syn keyword cp2kKeyword AUTO_VDW_RADII_TABLE
 syn keyword cp2kKeyword AUX_BASIS_SET
 syn keyword cp2kKeyword AUX_FIT_BASIS_SET
@@ -3737,7 +3738,6 @@ syn keyword cp2kKeyword ENERGY_WEIGHT
 syn keyword cp2kKeyword ENERGY_WINDOW
 syn keyword cp2kKeyword ENERGY_ZERO
 syn keyword cp2kKeyword ENFORCE_DECREASE
-syn keyword cp2kKeyword ENFORCE_MAX_DT
 syn keyword cp2kKeyword ENSCALE
 syn keyword cp2kKeyword ENSEMBLE
 syn keyword cp2kKeyword ENVELOP
@@ -6392,6 +6392,7 @@ syn keyword cp2kKeyword EIGENVECTORS EIGVECS
 syn keyword cp2kKeyword EIP-MODEL
 syn keyword cp2kKeyword ELEC_TEMP TELEC
 syn keyword cp2kKeyword ELEMENT_SYMBOL
+syn keyword cp2kKeyword ENFORCE_MAX_DT
 syn keyword cp2kKeyword EPSILON
 syn keyword cp2kKeyword EPSTAYLOR
 syn keyword cp2kKeyword EPSVRHO0 EPS_VRHO0
