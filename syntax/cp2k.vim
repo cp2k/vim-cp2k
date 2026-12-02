@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:5a3db73)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:2bb242e)
 
 if exists("b:current_syntax")
    finish
@@ -176,6 +176,7 @@ syn keyword cp2kConstant BAND
 syn keyword cp2kConstant BANDED
 syn keyword cp2kConstant BAND_STRUCTURE
 syn keyword cp2kConstant BAR1MOL
+syn keyword cp2kConstant BARE
 syn keyword cp2kConstant BARRIER
 syn keyword cp2kConstant BASIC
 syn keyword cp2kConstant BASIS_CENTER_OPT
@@ -223,6 +224,7 @@ syn keyword cp2kConstant BPW
 syn keyword cp2kConstant BROYDEN
 syn keyword cp2kConstant BROYDEN2
 syn keyword cp2kConstant BROYDEN_MIXING
+syn keyword cp2kConstant BSE
 syn keyword cp2kConstant BSSE
 syn keyword cp2kConstant BT1
 syn keyword cp2kConstant BT1_EXPLICIT
@@ -647,6 +649,7 @@ syn keyword cp2kConstant INVERSE_CHOLESKY
 syn keyword cp2kConstant INVERSE_DBCSR
 syn keyword cp2kConstant INVERSE_UPDATE
 syn keyword cp2kConstant IORA
+syn keyword cp2kConstant IPA
 syn keyword cp2kConstant IPEA1
 syn keyword cp2kConstant IPI
 syn keyword cp2kConstant IRAC
@@ -1109,6 +1112,7 @@ syn keyword cp2kConstant SCF
 syn keyword cp2kConstant SCF_MOMENT
 syn keyword cp2kConstant SCF_WFN
 syn keyword cp2kConstant SCMP
+syn keyword cp2kConstant SCREENED
 syn keyword cp2kConstant SCSDRPA75
 syn keyword cp2kConstant SCZORA(MP)
 syn keyword cp2kConstant SD
@@ -5174,6 +5178,7 @@ syn keyword cp2kKeyword REGRESSION_TEST
 syn keyword cp2kKeyword REGULARIZATION
 syn keyword cp2kKeyword REGULARIZATION_MINIMAX
 syn keyword cp2kKeyword REGULARIZATION_RI
+syn keyword cp2kKeyword REGULARIZATION_RI_CORRECTION
 syn keyword cp2kKeyword REG_LAMBDA
 syn keyword cp2kKeyword RELATIVE_PERMITTIVITY
 syn keyword cp2kKeyword RELATIVE_TOLERANCE
