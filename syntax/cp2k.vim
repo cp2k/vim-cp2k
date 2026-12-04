@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:2bb242e)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:243c300)
 
 if exists("b:current_syntax")
    finish
@@ -3396,6 +3396,7 @@ syn keyword cp2kKeyword CURRENT.WRITETRANSMISSION
 syn keyword cp2kKeyword CURRENT_FERMI_LEVEL
 syn keyword cp2kKeyword CURRENT_OPERATOR
 syn keyword cp2kKeyword CURRENT_WORKFUNCTION
+syn keyword cp2kKeyword CUSOLVER_N_MIN
 syn keyword cp2kKeyword CUSTOM_PATH
 syn keyword cp2kKeyword CUTOFF
 syn keyword cp2kKeyword CUTOFF_ATOMIC_CLUSTER
@@ -3587,6 +3588,7 @@ syn keyword cp2kKeyword DR
 syn keyword cp2kKeyword DROPLET_RADIUS
 syn keyword cp2kKeyword DRY_RUN
 syn keyword cp2kKeyword DT
+syn keyword cp2kKeyword DUMP_TASK_LISTS
 syn keyword cp2kKeyword DX
 syn keyword cp2kKeyword DYNAMIC_THRESHOLD
 syn keyword cp2kKeyword D_0
