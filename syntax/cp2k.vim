@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:243c300)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:4b1c2b1)
 
 if exists("b:current_syntax")
    finish
@@ -4010,6 +4010,7 @@ syn keyword cp2kKeyword FORCE_KDSO-D_EXCHANGE
 syn keyword cp2kKeyword FORCE_LAST
 syn keyword cp2kKeyword FORCE_NO_FULL
 syn keyword cp2kKeyword FORCE_NUMERICAL_GRADIENT
+syn keyword cp2kKeyword FORCE_NUMERICAL_GRADIENT_DX
 syn keyword cp2kKeyword FORCE_PAW
 syn keyword cp2kKeyword FORCE_RESCALING
 syn keyword cp2kKeyword FORCE_SCF_CALCULATION
@@ -4561,7 +4562,6 @@ syn keyword cp2kKeyword MM_STYLE
 syn keyword cp2kKeyword MM_SUBSYS
 syn keyword cp2kKeyword MODEFACTOR
 syn keyword cp2kKeyword MODEL
-syn keyword cp2kKeyword MODEL_ATOM_CHUNK_SIZE
 syn keyword cp2kKeyword MODEL_FP64
 syn keyword cp2kKeyword MODEL_GRADIENT_RUNTIME
 syn keyword cp2kKeyword MODEL_GRAD_NORM_RATIO
