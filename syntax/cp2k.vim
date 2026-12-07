@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:4b1c2b1)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:e8bfa5e)
 
 if exists("b:current_syntax")
    finish
@@ -341,7 +341,6 @@ syn keyword cp2kConstant DFTD2(CHG)
 syn keyword cp2kConstant DFTD3
 syn keyword cp2kConstant DFTD3(BJ)
 syn keyword cp2kConstant DFTD4
-syn keyword cp2kConstant DGEMM
 syn keyword cp2kConstant DIAG
 syn keyword cp2kConstant DIAGONAL
 syn keyword cp2kConstant DIAGONALIZATION
@@ -2995,7 +2994,6 @@ syn keyword cp2kKeyword ANNEALING_CELL
 syn keyword cp2kKeyword AO_EXPORT_TYPE
 syn keyword cp2kKeyword APOL
 syn keyword cp2kKeyword APPEND
-syn keyword cp2kKeyword APPLY_CUTOFF
 syn keyword cp2kKeyword APPLY_DELTA_PULSE
 syn keyword cp2kKeyword APPLY_DELTA_PULSE_MAG
 syn keyword cp2kKeyword APPLY_WFN_MIX_INIT_RESTART
