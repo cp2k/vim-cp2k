@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:a92aaed)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:03de161)
 
 if exists("b:current_syntax")
    finish
@@ -953,6 +953,7 @@ syn keyword cp2kConstant PDB
 syn keyword cp2kConstant PDG
 syn keyword cp2kConstant PDGEMM
 syn keyword cp2kConstant PERIODIC
+syn keyword cp2kConstant PERTURBATIVE
 syn keyword cp2kConstant PEXSI
 syn keyword cp2kConstant PIMD
 syn keyword cp2kConstant PINT
@@ -2770,6 +2771,7 @@ syn keyword cp2kSection SPECTRAL_LOCALIZER
 syn keyword cp2kSection SPECTRUM
 syn keyword cp2kSection SPHERE
 syn keyword cp2kSection SPHERE_SAMPLING
+syn keyword cp2kSection SPINOR_ENERGIES
 syn keyword cp2kSection SPINSPIN
 syn keyword cp2kSection SPLINE
 syn keyword cp2kSection SPL_COEFFS
@@ -4167,6 +4169,7 @@ syn keyword cp2kKeyword IC_CORR_LIST_BETA
 syn keyword cp2kKeyword IGNORE_CONVERGENCE_FAILURE
 syn keyword cp2kKeyword IGNORE_EXCITED
 syn keyword cp2kKeyword IGNORE_MISSING_CRITICAL_PARAMS
+syn keyword cp2kKeyword IGNORE_Z_VECTOR_CONVERGENCE_FAILURE
 syn keyword cp2kKeyword IK_SELECT
 syn keyword cp2kKeyword IMAGE_CHARGE_MODEL
 syn keyword cp2kKeyword IMAGE_MATRIX_METHOD
