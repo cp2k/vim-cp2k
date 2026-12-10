@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:03de161)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:4bc262f)
 
 if exists("b:current_syntax")
    finish
@@ -664,8 +664,10 @@ syn keyword cp2kConstant KDSO-D
 syn keyword cp2kConstant KERKER_MIXING
 syn keyword cp2kConstant KOELLING_HARMON
 syn keyword cp2kConstant KOHN-SHAM
+syn keyword cp2kConstant KPOINT_SET
 syn keyword cp2kConstant KPR2SCAN50
 syn keyword cp2kConstant KS
+syn keyword cp2kConstant KS_FREE
 syn keyword cp2kConstant L
 syn keyword cp2kConstant L1NORM
 syn keyword cp2kConstant L1SD
@@ -796,6 +798,7 @@ syn keyword cp2kConstant MOLECULAR_DYNAMICS
 syn keyword cp2kConstant MOLECULE
 syn keyword cp2kConstant MOL_SET
 syn keyword cp2kConstant MOM
+syn keyword cp2kConstant MONKHORST-PACK
 syn keyword cp2kConstant MONOCLINIC
 syn keyword cp2kConstant MONOCLINIC_GAMMA_AB
 syn keyword cp2kConstant MONTECARLO
@@ -1105,6 +1108,7 @@ syn keyword cp2kConstant SAA_ANDREUSSI
 syn keyword cp2kConstant SAD
 syn keyword cp2kConstant SAME_AS_PARTICLE
 syn keyword cp2kConstant SAOP
+syn keyword cp2kConstant SBE
 syn keyword cp2kConstant SCALAPACK
 syn keyword cp2kConstant SCAN
 syn keyword cp2kConstant SCDM
@@ -1122,6 +1126,7 @@ syn keyword cp2kConstant SELF_CONSISTENT
 syn keyword cp2kConstant SEMI_ANALYTIC
 syn keyword cp2kConstant SEQUENTIAL
 syn keyword cp2kConstant SERIAL
+syn keyword cp2kConstant SET+MP
 syn keyword cp2kConstant SETUP_ONLY
 syn keyword cp2kConstant SGP
 syn keyword cp2kConstant SHIFT
@@ -2584,6 +2589,8 @@ syn keyword cp2kSection NON_LOCAL
 syn keyword cp2kSection NORMALMODE
 syn keyword cp2kSection NOSE
 syn keyword cp2kSection NTO_ANALYSIS
+syn keyword cp2kSection OCCUPATIONS_KP
+syn keyword cp2kSection OCCUPATIONS_MO
 syn keyword cp2kSection ONE_CENTER_EXPANSION
 syn keyword cp2kSection OPBEND
 syn keyword cp2kSection OPTIMIZATION
@@ -2699,6 +2706,7 @@ syn keyword cp2kSection RESPONSE_SOLVER
 syn keyword cp2kSection RESP_CHARGES_TO_FILE
 syn keyword cp2kSection RESTART
 syn keyword cp2kSection RESTART_AVERAGES
+syn keyword cp2kSection RESTART_HAM
 syn keyword cp2kSection RESTART_HISTORY
 syn keyword cp2kSection RESTART_INFO
 syn keyword cp2kSection RESTART_WFN
@@ -2783,6 +2791,7 @@ syn keyword cp2kSection STM
 syn keyword cp2kSection STRESS
 syn keyword cp2kSection STRESS_TENSOR
 syn keyword cp2kSection STRING_METHOD
+syn keyword cp2kSection STRONG_FIELD_PROPAGATION_IN_SOLIDS
 syn keyword cp2kSection STRUCTURE_DATA
 syn keyword cp2kSection SUBCELL
 syn keyword cp2kSection SUBSYS
@@ -3483,6 +3492,7 @@ syn keyword cp2kKeyword DENS_CONV_MAX
 syn keyword cp2kKeyword DEOCC_ALPHA
 syn keyword cp2kKeyword DEOCC_BETA
 syn keyword cp2kKeyword DEPENDENCIES
+syn keyword cp2kKeyword DEPHASING_TIME
 syn keyword cp2kKeyword DERIVATIVES
 syn keyword cp2kKeyword DERIVATIVE_METHOD
 syn keyword cp2kKeyword DESCRIPTOR
@@ -3742,6 +3752,7 @@ syn keyword cp2kKeyword ENERGY_TOLERANCE
 syn keyword cp2kKeyword ENERGY_UNIT
 syn keyword cp2kKeyword ENERGY_WEIGHT
 syn keyword cp2kKeyword ENERGY_WINDOW
+syn keyword cp2kKeyword ENERGY_WINDOW_WITHOUT_DEPHASING
 syn keyword cp2kKeyword ENERGY_ZERO
 syn keyword cp2kKeyword ENFORCE_DECREASE
 syn keyword cp2kKeyword ENSCALE
@@ -4522,6 +4533,7 @@ syn keyword cp2kKeyword METRIC
 syn keyword cp2kKeyword MIN
 syn keyword cp2kKeyword MINIMAX
 syn keyword cp2kKeyword MINIMAX_QUADRATURE
+syn keyword cp2kKeyword MINIMAX_SAFETY_FACTOR
 syn keyword cp2kKeyword MINIMIZER
 syn keyword cp2kKeyword MIN_AMPLITUDE
 syn keyword cp2kKeyword MIN_BLOCK_SIZE
