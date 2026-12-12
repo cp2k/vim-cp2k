@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:4bc262f)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:108b196)
 
 if exists("b:current_syntax")
    finish
@@ -3008,7 +3008,6 @@ syn keyword cp2kKeyword APPEND
 syn keyword cp2kKeyword APPLY_DELTA_PULSE
 syn keyword cp2kKeyword APPLY_DELTA_PULSE_MAG
 syn keyword cp2kKeyword APPLY_WFN_MIX_INIT_RESTART
-syn keyword cp2kKeyword APPROX_KP_EXTRAPOL
 syn keyword cp2kKeyword APT_FD
 syn keyword cp2kKeyword APT_FD_DE
 syn keyword cp2kKeyword APT_FD_METHOD
