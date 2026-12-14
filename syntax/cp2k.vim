@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:108b196)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:c9ef773)
 
 if exists("b:current_syntax")
    finish
@@ -463,7 +463,6 @@ syn keyword cp2kConstant ENERGY_WINDOW
 syn keyword cp2kConstant EQUAL_A
 syn keyword cp2kConstant EQUAL_F
 syn keyword cp2kConstant EQUIVARIANT
-syn keyword cp2kConstant ERFC
 syn keyword cp2kConstant ESTIMATE
 syn keyword cp2kConstant ETRS
 syn keyword cp2kConstant EV
@@ -5993,7 +5992,6 @@ syn keyword cp2kKeyword ZRANGE
 syn keyword cp2kKeyword ZRIGHTVCTE
 syn keyword cp2kKeyword ZVGATEL
 syn keyword cp2kKeyword ZVGATER
-syn keyword cp2kKeyword Z_CUTOFF
 syn keyword cp2kKeyword Z_HI
 syn keyword cp2kKeyword Z_LOW
 syn keyword cp2kKeyword Z_MATRIX_METHOD
