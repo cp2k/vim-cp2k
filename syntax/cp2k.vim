@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:c9ef773)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:f4736a0)
 
 if exists("b:current_syntax")
    finish
@@ -299,7 +299,6 @@ syn keyword cp2kConstant CPCM
 syn keyword cp2kConstant CPU
 syn keyword cp2kConstant CRAZY
 syn keyword cp2kConstant CRD
-syn keyword cp2kConstant CS
 syn keyword cp2kConstant CSVR
 syn keyword cp2kConstant CUBE
 syn keyword cp2kConstant CUBE_FIT
@@ -1305,6 +1304,7 @@ syn keyword cp2kConstant WPR2SCAN50
 syn keyword cp2kConstant WR2SCAN
 syn keyword cp2kConstant W_0
 syn keyword cp2kConstant X
+syn keyword cp2kConstant X2C
 syn keyword cp2kConstant X3LYP
 syn keyword cp2kConstant XALMO_1DIAG
 syn keyword cp2kConstant XALMO_SCF
@@ -1693,6 +1693,7 @@ syn keyword cp2kSection GGA_C_BMK
 syn keyword cp2kSection GGA_C_CCDF
 syn keyword cp2kSection GGA_C_CHACHIYO
 syn keyword cp2kSection GGA_C_CS1
+syn keyword cp2kSection GGA_C_EPC19
 syn keyword cp2kSection GGA_C_FT97
 syn keyword cp2kSection GGA_C_GAM
 syn keyword cp2kSection GGA_C_GAPC
@@ -1872,6 +1873,8 @@ syn keyword cp2kSection GGA_X_FT97_B
 syn keyword cp2kSection GGA_X_G96
 syn keyword cp2kSection GGA_X_GAM
 syn keyword cp2kSection GGA_X_GG99
+syn keyword cp2kSection GGA_X_GOS
+syn keyword cp2kSection GGA_X_GOS_SOL
 syn keyword cp2kSection GGA_X_HCTH_A
 syn keyword cp2kSection GGA_X_HJS_B88
 syn keyword cp2kSection GGA_X_HJS_B88_V2
@@ -2094,6 +2097,7 @@ syn keyword cp2kSection HYB_GGA_X_CAM_S12G
 syn keyword cp2kSection HYB_GGA_X_CAM_S12H
 syn keyword cp2kSection HYB_GGA_X_N12_SX
 syn keyword cp2kSection HYB_GGA_X_PBE_ERF_GWS
+syn keyword cp2kSection HYB_GGA_X_PBE_ERF_LAIKOV
 syn keyword cp2kSection HYB_GGA_X_S12H
 syn keyword cp2kSection HYB_GGA_X_SOGGA11_X
 syn keyword cp2kSection HYB_LDA_XC_B93
@@ -2155,6 +2159,7 @@ syn keyword cp2kSection HYB_MGGA_X_REVM11
 syn keyword cp2kSection HYB_MGGA_X_REVSCAN0
 syn keyword cp2kSection HYB_MGGA_X_SCAN0
 syn keyword cp2kSection HYB_MGGA_X_TAU_HCTH
+syn keyword cp2kSection HYB_MGGA_X_TPSS_ERF_GOLL
 syn keyword cp2kSection HYB_MGGA_X_WR2SCAN
 syn keyword cp2kSection HYDRONIUM_DISTANCE
 syn keyword cp2kSection HYDRONIUM_SHELL
@@ -2352,6 +2357,7 @@ syn keyword cp2kSection MGGA_C_MN12_SX
 syn keyword cp2kSection MGGA_C_MN15
 syn keyword cp2kSection MGGA_C_MN15_L
 syn keyword cp2kSection MGGA_C_MSCAN
+syn keyword cp2kSection MGGA_C_OFR2
 syn keyword cp2kSection MGGA_C_PI_M06_2X
 syn keyword cp2kSection MGGA_C_PI_M06_2X_DL
 syn keyword cp2kSection MGGA_C_PKZB
@@ -2378,6 +2384,7 @@ syn keyword cp2kSection MGGA_C_SCAN_VV10
 syn keyword cp2kSection MGGA_C_TM
 syn keyword cp2kSection MGGA_C_TPSS
 syn keyword cp2kSection MGGA_C_TPSSLOC
+syn keyword cp2kSection MGGA_C_TPSS_ERF_GOLL
 syn keyword cp2kSection MGGA_C_TPSS_GAUSSIAN
 syn keyword cp2kSection MGGA_C_VSXC
 syn keyword cp2kSection MGGA_K_CSK1
@@ -2392,6 +2399,7 @@ syn keyword cp2kSection MGGA_K_PC07
 syn keyword cp2kSection MGGA_K_PC07_OPT
 syn keyword cp2kSection MGGA_K_PGSL025
 syn keyword cp2kSection MGGA_K_RDA
+syn keyword cp2kSection MGGA_K_RPP
 syn keyword cp2kSection MGGA_XC_B97M_V
 syn keyword cp2kSection MGGA_XC_CC06
 syn keyword cp2kSection MGGA_XC_HLE17
@@ -2475,6 +2483,7 @@ syn keyword cp2kSection MGGA_X_MSPBEL
 syn keyword cp2kSection MGGA_X_MSRPBEL
 syn keyword cp2kSection MGGA_X_MTASK
 syn keyword cp2kSection MGGA_X_MVS
+syn keyword cp2kSection MGGA_X_OFR2
 syn keyword cp2kSection MGGA_X_PBE_GX
 syn keyword cp2kSection MGGA_X_PKZB
 syn keyword cp2kSection MGGA_X_R2SCAN
@@ -5157,7 +5166,9 @@ syn keyword cp2kKeyword REALSPACE
 syn keyword cp2kKeyword REAL_AXIS_INTEGRATION_METHOD
 syn keyword cp2kKeyword REAL_OCCUPATION_MATRIX
 syn keyword cp2kKeyword REAL_SPACE
+syn keyword cp2kKeyword REBUILD_EPS_SCF_FACTOR
 syn keyword cp2kKeyword REBUILD_FREQUENCY
+syn keyword cp2kKeyword REBUILD_INTERVAL
 syn keyword cp2kKeyword RECALC_RESIDUAL
 syn keyword cp2kKeyword RECURSIVE_DIAGONALIZATION
 syn keyword cp2kKeyword REDUCE_AUX_BF
@@ -6071,8 +6082,6 @@ syn keyword cp2kKeyword _BETA4[0]
 syn keyword cp2kKeyword _BETA4[1]
 syn keyword cp2kKeyword _BETA4[2]
 syn keyword cp2kKeyword _BF
-syn keyword cp2kKeyword _BLOC_A
-syn keyword cp2kKeyword _BLOC_B
 syn keyword cp2kKeyword _BNU0
 syn keyword cp2kKeyword _BNU1
 syn keyword cp2kKeyword _BNU2
@@ -6294,6 +6303,7 @@ syn keyword cp2kKeyword _MALPHA
 syn keyword cp2kKeyword _MBETA
 syn keyword cp2kKeyword _MDELTA
 syn keyword cp2kKeyword _MGAMMA
+syn keyword cp2kKeyword _MP
 syn keyword cp2kKeyword _MU
 syn keyword cp2kKeyword _MU1
 syn keyword cp2kKeyword _MU2
@@ -6318,6 +6328,9 @@ syn keyword cp2kKeyword _PREFACTOR
 syn keyword cp2kKeyword _Q
 syn keyword cp2kKeyword _R0
 syn keyword cp2kKeyword _R1
+syn keyword cp2kKeyword _RPP_C1
+syn keyword cp2kKeyword _RPP_C2
+syn keyword cp2kKeyword _RPP_C3
 syn keyword cp2kKeyword _SCALGGAC
 syn keyword cp2kKeyword _SCALLDAC
 syn keyword cp2kKeyword _SX
