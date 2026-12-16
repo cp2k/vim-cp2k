@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:f4736a0)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:1a41bd5)
 
 if exists("b:current_syntax")
    finish
@@ -954,7 +954,6 @@ syn keyword cp2kConstant PDB
 syn keyword cp2kConstant PDG
 syn keyword cp2kConstant PDGEMM
 syn keyword cp2kConstant PERIODIC
-syn keyword cp2kConstant PERTURBATIVE
 syn keyword cp2kConstant PEXSI
 syn keyword cp2kConstant PIMD
 syn keyword cp2kConstant PINT
