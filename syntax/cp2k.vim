@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:adb65fe)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:2893d9d)
 
 if exists("b:current_syntax")
    finish
@@ -132,6 +132,7 @@ syn keyword cp2kConstant ATOM_EMBEDDING
 syn keyword cp2kConstant AUTO
 syn keyword cp2kConstant AUTOMATIC
 syn keyword cp2kConstant AUTOSELECT
+syn keyword cp2kConstant AVAS
 syn keyword cp2kConstant AVERAGE
 syn keyword cp2kConstant AVX2_BLOCK1
 syn keyword cp2kConstant AVX2_BLOCK2
@@ -633,6 +634,7 @@ syn keyword cp2kConstant HSE12
 syn keyword cp2kConstant HSE12S
 syn keyword cp2kConstant HSESOL
 syn keyword cp2kConstant HYDROSTATICSHOCK
+syn keyword cp2kConstant IAO
 syn keyword cp2kConstant IDENTITY
 syn keyword cp2kConstant IMOM
 syn keyword cp2kConstant IMOMM
@@ -1958,6 +1960,7 @@ syn keyword cp2kSection GOODWIN
 syn keyword cp2kSection GRID
 syn keyword cp2kSection GRID_INFORMATION
 syn keyword cp2kSection GRID_OPTIMIZATION
+syn keyword cp2kSection GRPP_CHANNEL
 syn keyword cp2kSection GRRM
 syn keyword cp2kSection GTH_POTENTIAL
 syn keyword cp2kSection GUESS_CLI
@@ -3363,8 +3366,10 @@ syn keyword cp2kKeyword CORE
 syn keyword cp2kKeyword CORE_CHARGE
 syn keyword cp2kKeyword CORE_CHARGES_RADII
 syn keyword cp2kKeyword CORE_CHARGE_RADII
+syn keyword cp2kKeyword CORE_COEFFICIENT
 syn keyword cp2kKeyword CORE_CORRECTION
 syn keyword cp2kKeyword CORE_CORR_DIP
+syn keyword cp2kKeyword CORE_EXPONENT
 syn keyword cp2kKeyword CORE_FILL
 syn keyword cp2kKeyword CORE_FILL_SPREAD
 syn keyword cp2kKeyword CORE_HAMILTONIAN
@@ -3806,6 +3811,7 @@ syn keyword cp2kKeyword EPS_ERROR
 syn keyword cp2kKeyword EPS_ERROR_EARLY
 syn keyword cp2kKeyword EPS_FB
 syn keyword cp2kKeyword EPS_FCI
+syn keyword cp2kKeyword EPS_FCI_GAP
 syn keyword cp2kKeyword EPS_FERMI
 syn keyword cp2kKeyword EPS_FERMI_DIRAC
 syn keyword cp2kKeyword EPS_FILTER
@@ -3930,6 +3936,7 @@ syn keyword cp2kKeyword EXCLUDE_EI
 syn keyword cp2kKeyword EXCLUDE_MM
 syn keyword cp2kKeyword EXCLUDE_QM
 syn keyword cp2kKeyword EXCLUDE_VDW
+syn keyword cp2kKeyword EXPONENT
 syn keyword cp2kKeyword EXPONENT_TAILORED_WEIGHTS
 syn keyword cp2kKeyword EXPORT_PROJECTION_CANDIDATES
 syn keyword cp2kKeyword EXP_ACCURACY
@@ -3960,6 +3967,7 @@ syn keyword cp2kKeyword FAB
 syn keyword cp2kKeyword FACTORIZATION
 syn keyword cp2kKeyword FACTOR_LS
 syn keyword cp2kKeyword FACTOR_S9_TERM
+syn keyword cp2kKeyword FCI_ENSEMBLE
 syn keyword cp2kKeyword FERMI_AMALDI
 syn keyword cp2kKeyword FERMI_CONTACT
 syn keyword cp2kKeyword FERMI_EXP
@@ -4146,6 +4154,7 @@ syn keyword cp2kKeyword GROUP_ENERGY_NR
 syn keyword cp2kKeyword GROUP_ENERGY_SIZE
 syn keyword cp2kKeyword GROUP_PARTITION
 syn keyword cp2kKeyword GROUP_SIZE
+syn keyword cp2kKeyword GRPP_CORE_ELECTRONS
 syn keyword cp2kKeyword GSPACE_SMOOTHING
 syn keyword cp2kKeyword GTOP_INFO
 syn keyword cp2kKeyword GTO_KIND
@@ -4193,6 +4202,7 @@ syn keyword cp2kKeyword IMAGE_CHARGE_MODEL
 syn keyword cp2kKeyword IMAGE_MATRIX_METHOD
 syn keyword cp2kKeyword IMAGE_RESTART_FILE_NAME
 syn keyword cp2kKeyword IMAGINARY_TIME_STRIDE
+syn keyword cp2kKeyword INCLUDE_FIXED_ATOMS
 syn keyword cp2kKeyword INCLUDE_IMAGES
 syn keyword cp2kKeyword INDEX_PERTURBED_ATOM
 syn keyword cp2kKeyword INDICES
@@ -5007,6 +5017,7 @@ syn keyword cp2kKeyword POT_FILE_NAME
 syn keyword cp2kKeyword POT_GUESS
 syn keyword cp2kKeyword POT_TYPE
 syn keyword cp2kKeyword POWELL_OPT
+syn keyword cp2kKeyword POWER
 syn keyword cp2kKeyword PPL_RADII
 syn keyword cp2kKeyword PPL_RI
 syn keyword cp2kKeyword PPNL_RADII
@@ -5071,6 +5082,7 @@ syn keyword cp2kKeyword PROGRESSION_FACTOR
 syn keyword cp2kKeyword PROJECT
 syn keyword cp2kKeyword PROJECTED_AREA
 syn keyword cp2kKeyword PROJECTED_AREA_2
+syn keyword cp2kKeyword PROJECTION_THRESHOLD
 syn keyword cp2kKeyword PROJECT_NAME
 syn keyword cp2kKeyword PROJ_FORMULA
 syn keyword cp2kKeyword PROJ_VELOCITY_VERLET
@@ -5779,6 +5791,7 @@ syn keyword cp2kKeyword TRUNCATION_RADIUS
 syn keyword cp2kKeyword TRUNC_COULOMB_RI_X
 syn keyword cp2kKeyword TRUST_RAD
 syn keyword cp2kKeyword TRUST_RADIUS
+syn keyword cp2kKeyword TWO_J
 syn keyword cp2kKeyword TYPE
 syn keyword cp2kKeyword TYPEOFINTEGRAL
 syn keyword cp2kKeyword TYPE_OF_CONSTRAINT
