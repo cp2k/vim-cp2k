@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:2893d9d)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:6bd4609)
 
 if exists("b:current_syntax")
    finish
@@ -4072,6 +4072,7 @@ syn keyword cp2kKeyword FREQ_4
 syn keyword cp2kKeyword FREQ_5
 syn keyword cp2kKeyword FREQ_MAX_FIT
 syn keyword cp2kKeyword FROM_ENERGY
+syn keyword cp2kKeyword FROZEN_CORE_BELOW_VBM
 syn keyword cp2kKeyword FROZEN_MO_ENERGY_TERM
 syn keyword cp2kKeyword FULLY_PERIODIC
 syn keyword cp2kKeyword FULL_GRID
@@ -5434,6 +5435,7 @@ syn keyword cp2kKeyword SELECTED_STATES_ON_ATOM_LIST
 syn keyword cp2kKeyword SELF_CONSISTENCY
 syn keyword cp2kKeyword SELF_CONSISTENT
 syn keyword cp2kKeyword SEMICORE_LEVEL
+syn keyword cp2kKeyword SEPARATE_CORE_VALENCE_BASIS
 syn keyword cp2kKeyword SETEMAX
 syn keyword cp2kKeyword SETEMIN
 syn keyword cp2kKeyword SETENERGYRANGE
