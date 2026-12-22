@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:6bd4609)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:77661e8)
 
 if exists("b:current_syntax")
    finish
@@ -2529,7 +2529,6 @@ syn keyword cp2kSection MINBAS_MOLDEN
 syn keyword cp2kSection MINIMA_CRAWLING
 syn keyword cp2kSection MINIMA_HOPPING
 syn keyword cp2kSection MINIMA_TRAJECTORY
-syn keyword cp2kSection MINIMUM_TRACKING_LINEAR_RESPONSE
 syn keyword cp2kSection MIXED
 syn keyword cp2kSection MIXED_CDFT
 syn keyword cp2kSection MIXED_ENERGIES
@@ -2577,6 +2576,7 @@ syn keyword cp2kSection MSD_MOLECULE
 syn keyword cp2kSection MSST
 syn keyword cp2kSection MS_RESTART
 syn keyword cp2kSection MT
+syn keyword cp2kSection MTLR
 syn keyword cp2kSection MULLIKEN
 syn keyword cp2kSection MULLIKEN_RESTRAINT
 syn keyword cp2kSection MULTIPLE_FORCE_EVALS
@@ -2811,6 +2811,7 @@ syn keyword cp2kSection SYMMETRY
 syn keyword cp2kSection S_CSR_WRITE
 syn keyword cp2kSection TABPOT
 syn keyword cp2kSection TAGDIFF_CLI
+syn keyword cp2kSection TARGET
 syn keyword cp2kSection TBLITE
 syn keyword cp2kSection TBLITE_MIXER
 syn keyword cp2kSection TDDFPT
@@ -3898,7 +3899,7 @@ syn keyword cp2kKeyword EPS_SYMMETRY_OPERATORS
 syn keyword cp2kKeyword EPS_TARGET_FACTOR
 syn keyword cp2kKeyword EPS_TAYLOR
 syn keyword cp2kKeyword EPS_TD_FILTER
-syn keyword cp2kKeyword EPS_U_J_LOOP
+syn keyword cp2kKeyword EPS_U_J
 syn keyword cp2kKeyword EPS_U_RAMPING
 syn keyword cp2kKeyword EPS_X
 syn keyword cp2kKeyword EP_LIN_SOLVER
@@ -4205,7 +4206,6 @@ syn keyword cp2kKeyword IMAGE_RESTART_FILE_NAME
 syn keyword cp2kKeyword IMAGINARY_TIME_STRIDE
 syn keyword cp2kKeyword INCLUDE_FIXED_ATOMS
 syn keyword cp2kKeyword INCLUDE_IMAGES
-syn keyword cp2kKeyword INDEX_PERTURBED_ATOM
 syn keyword cp2kKeyword INDICES
 syn keyword cp2kKeyword INERTIA
 syn keyword cp2kKeyword INET
@@ -4500,7 +4500,6 @@ syn keyword cp2kKeyword MAX_LS
 syn keyword cp2kKeyword MAX_MEMORY
 syn keyword cp2kKeyword MAX_MEMORY_MB
 syn keyword cp2kKeyword MAX_MOMENT
-syn keyword cp2kKeyword MAX_MTLR_LOOP
 syn keyword cp2kKeyword MAX_MULTIPOLE_EXPANSION
 syn keyword cp2kKeyword MAX_NMO
 syn keyword cp2kKeyword MAX_N_QM
@@ -4636,7 +4635,6 @@ syn keyword cp2kKeyword MP_GRID
 syn keyword cp2kKeyword MSD_PER_KIND
 syn keyword cp2kKeyword MSD_PER_MOLKIND
 syn keyword cp2kKeyword MSD_PER_REGION
-syn keyword cp2kKeyword MTLR_REFERENCE_SCF
 syn keyword cp2kKeyword MTS
 syn keyword cp2kKeyword MU
 syn keyword cp2kKeyword MULTIGRID_CUTOFF
@@ -5198,6 +5196,7 @@ syn keyword cp2kKeyword REFERENCE_FUNCTIONAL
 syn keyword cp2kKeyword REFERENCE_ORB_CANONICAL
 syn keyword cp2kKeyword REFERENCE_POINT
 syn keyword cp2kKeyword REFERENCE_POINT_2
+syn keyword cp2kKeyword REFERENCE_SCF
 syn keyword cp2kKeyword REFERENCE_SET
 syn keyword cp2kKeyword REFINEMENT_FACTOR
 syn keyword cp2kKeyword REFINE_FERMI_LEVEL
@@ -5816,6 +5815,7 @@ syn keyword cp2kKeyword UNIX
 syn keyword cp2kKeyword UPDATE_HS
 syn keyword cp2kKeyword UPDATE_METHOD
 syn keyword cp2kKeyword UPDATE_XC_ENERGY
+syn keyword cp2kKeyword UPF_INVERSE_COMPACT
 syn keyword cp2kKeyword UPPER_BOUND
 syn keyword cp2kKeyword UPPER_ENERGY_CUTOFF
 syn keyword cp2kKeyword UPPER_TRIANGULAR
