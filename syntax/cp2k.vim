@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:77661e8)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (git:42191ad)
 
 if exists("b:current_syntax")
    finish
@@ -5384,6 +5384,7 @@ syn keyword cp2kKeyword SAC_KIN
 syn keyword cp2kKeyword SAC_PPL
 syn keyword cp2kKeyword SAFE_COMPUTATION
 syn keyword cp2kKeyword SAFE_DIIS
+syn keyword cp2kKeyword SAMPLE_IN_SCF
 syn keyword cp2kKeyword SAMPLING_METHOD
 syn keyword cp2kKeyword SANITY_CHECK
 syn keyword cp2kKeyword SAP_OCE
@@ -5815,7 +5816,9 @@ syn keyword cp2kKeyword UNIX
 syn keyword cp2kKeyword UPDATE_HS
 syn keyword cp2kKeyword UPDATE_METHOD
 syn keyword cp2kKeyword UPDATE_XC_ENERGY
+syn keyword cp2kKeyword UPF_ANGULAR_REFERENCE_CELL
 syn keyword cp2kKeyword UPF_INVERSE_COMPACT
+syn keyword cp2kKeyword UPF_INVERSE_HIGH_ORDER
 syn keyword cp2kKeyword UPPER_BOUND
 syn keyword cp2kKeyword UPPER_ENERGY_CUTOFF
 syn keyword cp2kKeyword UPPER_TRIANGULAR
