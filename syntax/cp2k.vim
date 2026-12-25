@@ -7,7 +7,7 @@
 " - XSLT dump and improved syntax highlighting (10.12.2013, Matthias Krack)
 " - Folding and automatic indentation added (13.12.2013, Matthias Krack)
 " - Remove folding since it overrides user's defaults (18.11.2016, Patrick Seewald)
-" CP2K-Version: CP2K version 2026.2 (Development Version) (git:42191ad)
+" CP2K-Version: CP2K version 2026.2 (Development Version) (unknown)
 
 if exists("b:current_syntax")
    finish
@@ -1147,6 +1147,7 @@ syn keyword cp2kConstant SLATERDIRACEXCHANGE
 syn keyword cp2kConstant SM
 syn keyword cp2kConstant SMM
 syn keyword cp2kConstant SMOOTH
+syn keyword cp2kConstant SOCKET
 syn keyword cp2kConstant SOE
 syn keyword cp2kConstant SOFT_DENSITY
 syn keyword cp2kConstant SOFT_ONLY
@@ -5567,6 +5568,7 @@ syn keyword cp2kKeyword SPHERICAL_CUTOFF
 syn keyword cp2kKeyword SPHERICAL_HARMONICS
 syn keyword cp2kKeyword SPINCONFLEADS
 syn keyword cp2kKeyword SPINFLIP
+syn keyword cp2kKeyword SPINORS
 syn keyword cp2kKeyword SPINPOL_PARAM_FILE_NAME
 syn keyword cp2kKeyword SPIN_CHANNEL
 syn keyword cp2kKeyword SPIN_CONFIG
