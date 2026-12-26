@@ -3239,6 +3239,7 @@ syn keyword cp2kKeyword CALLGRAPH_FILE_NAME
 syn keyword cp2kKeyword CANONICALIZE
 syn keyword cp2kKeyword CAPTAIN_MINION
 syn keyword cp2kKeyword CARTESIAN
+syn keyword cp2kKeyword CARTESIAN_HALF_TURNS
 syn keyword cp2kKeyword CARTESIAN_OVERLAP
 syn keyword cp2kKeyword CAVITY_CONFINE
 syn keyword cp2kKeyword CAVITY_PRINT
@@ -5088,6 +5089,7 @@ syn keyword cp2kKeyword PROJ_FORMULA
 syn keyword cp2kKeyword PROJ_VELOCITY_VERLET
 syn keyword cp2kKeyword PROPAGATE_REF
 syn keyword cp2kKeyword PROPAGATOR
+syn keyword cp2kKeyword PROPER_ROTATIONS_ONLY
 syn keyword cp2kKeyword PRUNING_SCHEME
 syn keyword cp2kKeyword PSEUDOPOTENTIAL_GAPW_REPRESENTATION
 syn keyword cp2kKeyword PSEUDO_CANONICAL
