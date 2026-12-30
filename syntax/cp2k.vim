@@ -1526,6 +1526,7 @@ syn keyword cp2kSection DENSITY_GRADIENT
 syn keyword cp2kSection DENSITY_MATRIX
 syn keyword cp2kSection DERIVATIVES
 syn keyword cp2kSection DERIVED_BASIS_SETS
+syn keyword cp2kSection DESCRIPTOR
 syn keyword cp2kSection DETAILED_ENERGY
 syn keyword cp2kSection DFT
 syn keyword cp2kSection DFTB
@@ -2616,6 +2617,7 @@ syn keyword cp2kSection OPT_INFO
 syn keyword cp2kSection OPT_RI_BASIS
 syn keyword cp2kSection ORBITALS
 syn keyword cp2kSection OT
+syn keyword cp2kSection OTF_MLFF
 syn keyword cp2kSection OT_SOLVER
 syn keyword cp2kSection OUTER_SCF
 syn keyword cp2kSection OVERLAP_CONDITION
@@ -3423,6 +3425,7 @@ syn keyword cp2kKeyword CUSOLVER_N_MIN
 syn keyword cp2kKeyword CUSTOM_PATH
 syn keyword cp2kKeyword CUTOFF
 syn keyword cp2kKeyword CUTOFF_ATOMIC_CLUSTER
+syn keyword cp2kKeyword CUTOFF_MODE
 syn keyword cp2kKeyword CUTOFF_RADIUS
 syn keyword cp2kKeyword CUTOFF_RADIUS_RI
 syn keyword cp2kKeyword CUTOFF_RADIUS_RL_AO
@@ -3756,6 +3759,7 @@ syn keyword cp2kKeyword ENERGY_INTERVAL
 syn keyword cp2kKeyword ENERGY_LBOUND
 syn keyword cp2kKeyword ENERGY_LOCALIZATION_FUNCTION
 syn keyword cp2kKeyword ENERGY_LOCALIZATION_WEIGHT
+syn keyword cp2kKeyword ENERGY_OFFSET
 syn keyword cp2kKeyword ENERGY_PRECISION
 syn keyword cp2kKeyword ENERGY_RANGE
 syn keyword cp2kKeyword ENERGY_SCALING
@@ -3772,6 +3776,8 @@ syn keyword cp2kKeyword ENFORCE_DECREASE
 syn keyword cp2kKeyword ENSCALE
 syn keyword cp2kKeyword ENSEMBLE
 syn keyword cp2kKeyword ENVELOP
+syn keyword cp2kKeyword ENV_BUFFER
+syn keyword cp2kKeyword ENV_THRESH
 syn keyword cp2kKeyword EN_CONSTANTS
 syn keyword cp2kKeyword EN_SHIFT_TYPE
 syn keyword cp2kKeyword EOS_SHIFT
@@ -4058,6 +4064,8 @@ syn keyword cp2kKeyword FRAGMENT_B_FILE_NAME
 syn keyword cp2kKeyword FRAGMENT_B_SPIN_FILE
 syn keyword cp2kKeyword FRAGMENT_CONSTRAINT
 syn keyword cp2kKeyword FRAG_RANGE
+syn keyword cp2kKeyword FRAME_BUFFER
+syn keyword cp2kKeyword FRAME_CAP
 syn keyword cp2kKeyword FRAME_COUNT
 syn keyword cp2kKeyword FRAME_START
 syn keyword cp2kKeyword FRAME_STOP
@@ -4185,6 +4193,8 @@ syn keyword cp2kKeyword HE_HE
 syn keyword cp2kKeyword HFXSR_PRIMBAS
 syn keyword cp2kKeyword HFX_BALANCE_IN_CORE
 syn keyword cp2kKeyword HFX_LIBRARY
+syn keyword cp2kKeyword HIGH_ERR_NENVS
+syn keyword cp2kKeyword HIGH_ERR_THRESH
 syn keyword cp2kKeyword HIGH_LEVEL_EMBED_SUBSYS
 syn keyword cp2kKeyword HILL_TAIL_CUTOFF
 syn keyword cp2kKeyword HISTORY
@@ -4525,6 +4535,7 @@ syn keyword cp2kKeyword MAX_STEPSIZE
 syn keyword cp2kKeyword MAX_STEP_SIZE
 syn keyword cp2kKeyword MAX_SUBSPACE_FACTOR
 syn keyword cp2kKeyword MAX_TAYLOR
+syn keyword cp2kKeyword MAX_THREADS
 syn keyword cp2kKeyword MAX_TIMESTEP_FACTOR
 syn keyword cp2kKeyword MAX_TRUST_RADIUS
 syn keyword cp2kKeyword MAX_VAR_FRACTION
@@ -4658,6 +4669,8 @@ syn keyword cp2kKeyword NAB_MIN
 syn keyword cp2kKeyword NAME_BODY
 syn keyword cp2kKeyword NATOMS
 syn keyword cp2kKeyword NBAS
+syn keyword cp2kKeyword NBAS_RAD
+syn keyword cp2kKeyword NBAS_RAD_MODE
 syn keyword cp2kKeyword NBEADS
 syn keyword cp2kKeyword NBIN
 syn keyword cp2kKeyword NBINS
@@ -4681,6 +4694,8 @@ syn keyword cp2kKeyword NELECTRON
 syn keyword cp2kKeyword NENERGIMCIRCLE
 syn keyword cp2kKeyword NENERGIMLINE
 syn keyword cp2kKeyword NENERGREAL
+syn keyword cp2kKeyword NENVS_AVG
+syn keyword cp2kKeyword NENVS_MIN
 syn keyword cp2kKeyword NEQUIL_STEPS
 syn keyword cp2kKeyword NEUMANN_DIRECTIONS
 syn keyword cp2kKeyword NEUTRAL_ELECTRONS
@@ -4715,6 +4730,9 @@ syn keyword cp2kKeyword NNP_INPUT_FILE_NAME
 syn keyword cp2kKeyword NN_B
 syn keyword cp2kKeyword NN_RADIUS
 syn keyword cp2kKeyword NOCOMPATIBILITY
+syn keyword cp2kKeyword NOISE_E
+syn keyword cp2kKeyword NOISE_F
+syn keyword cp2kKeyword NOISE_S
 syn keyword cp2kKeyword NOISE_SCALE
 syn keyword cp2kKeyword NOISY_GAMMA
 syn keyword cp2kKeyword NOISY_GAMMA_REGION
@@ -4863,6 +4881,7 @@ syn keyword cp2kKeyword OPTIMIZER
 syn keyword cp2kKeyword OPTIMIZE_AUGMENTATION_FUNCTIONS
 syn keyword cp2kKeyword OPTIMIZE_END_POINTS
 syn keyword cp2kKeyword OPTIMIZE_FILE_NAME
+syn keyword cp2kKeyword OPTIMIZE_HYPS
 syn keyword cp2kKeyword OPTX_A1
 syn keyword cp2kKeyword OPTX_A2
 syn keyword cp2kKeyword OPTX_GAMMA
@@ -4897,6 +4916,7 @@ syn keyword cp2kKeyword OUTER_RADIUS
 syn keyword cp2kKeyword OUTPUT
 syn keyword cp2kKeyword OUTPUT_BUFFER_SIZE
 syn keyword cp2kKeyword OUTPUT_EMP
+syn keyword cp2kKeyword OUTPUT_FILE
 syn keyword cp2kKeyword OUTPUT_FILE_NAME
 syn keyword cp2kKeyword OUTPUT_PATH
 syn keyword cp2kKeyword OUTPUT_TEXT
@@ -5031,6 +5051,8 @@ syn keyword cp2kKeyword PRECONDITIONER
 syn keyword cp2kKeyword PRECOND_FILTER_THRESHOLD
 syn keyword cp2kKeyword PRECOND_FREQ
 syn keyword cp2kKeyword PRECOND_SOLVER
+syn keyword cp2kKeyword PREDICT_ENERGY
+syn keyword cp2kKeyword PREDICT_STRESS
 syn keyword cp2kKeyword PREFERRED_CHOLESKY_LIBRARY
 syn keyword cp2kKeyword PREFERRED_DGEMM_LIBRARY
 syn keyword cp2kKeyword PREFERRED_DIAG_LIBRARY
@@ -5102,6 +5124,7 @@ syn keyword cp2kKeyword PULAY_BETA
 syn keyword cp2kKeyword PURGE_FREQ
 syn keyword cp2kKeyword PURGE_HISTORY
 syn keyword cp2kKeyword PURGE_OFFSET
+syn keyword cp2kKeyword PURGE_WFN_HISTORY
 syn keyword cp2kKeyword PURIFICATION_METHOD
 syn keyword cp2kKeyword PWOH
 syn keyword cp2kKeyword PW_CUTOFF
@@ -5207,10 +5230,15 @@ syn keyword cp2kKeyword REF_ADD_LUMO
 syn keyword cp2kKeyword REF_CELL_FILE_NAME
 syn keyword cp2kKeyword REF_EMBED_SUBSYS
 syn keyword cp2kKeyword REF_ENERGY
+syn keyword cp2kKeyword REF_EXPONENT
 syn keyword cp2kKeyword REF_FORCE_FILE_NAME
+syn keyword cp2kKeyword REF_HISTORY
+syn keyword cp2kKeyword REF_INITIAL
+syn keyword cp2kKeyword REF_INTERVAL
 syn keyword cp2kKeyword REF_MO_FILE_NAME
 syn keyword cp2kKeyword REF_MO_INDEX
 syn keyword cp2kKeyword REF_MO_SPIN
+syn keyword cp2kKeyword REF_THRESH
 syn keyword cp2kKeyword REF_TRAJ_FILE_NAME
 syn keyword cp2kKeyword REGION
 syn keyword cp2kKeyword REGRESSION_TEST
@@ -5770,6 +5798,7 @@ syn keyword cp2kKeyword TRACE
 syn keyword cp2kKeyword TRACE_MASTER
 syn keyword cp2kKeyword TRACE_MAX
 syn keyword cp2kKeyword TRACE_ROUTINES
+syn keyword cp2kKeyword TRAIN
 syn keyword cp2kKeyword TRAJ_FILE_NAME
 syn keyword cp2kKeyword TRANSA
 syn keyword cp2kKeyword TRANSB
@@ -6008,6 +6037,7 @@ syn keyword cp2kKeyword Y_HI
 syn keyword cp2kKeyword Y_LOW
 syn keyword cp2kKeyword Y_XTNT
 syn keyword cp2kKeyword Z2
+syn keyword cp2kKeyword ZBL_REPULSION
 syn keyword cp2kKeyword ZBL_SCATTERING
 syn keyword cp2kKeyword ZBROADENINGG
 syn keyword cp2kKeyword ZEEMANTERMBX
