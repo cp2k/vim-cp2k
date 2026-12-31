@@ -3922,7 +3922,7 @@ syn keyword cp2kKeyword ERROR_ESTIMATION_METHOD
 syn keyword cp2kKeyword ERROR_LIMIT
 syn keyword cp2kKeyword ERROR_SUBSPACE_SIZE
 syn keyword cp2kKeyword ESCAPE_HISTORY_LENGTH
-syn keyword cp2kKeyword ESIMATE_ACC_PROB
+syn keyword cp2kKeyword ESTIMATE_ACC_PROB
 syn keyword cp2kKeyword ETA
 syn keyword cp2kKeyword ETA_LIST
 syn keyword cp2kKeyword EVAL
